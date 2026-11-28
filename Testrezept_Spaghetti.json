@@ -1,0 +1,19 @@
+{
+  "name": "Spaghetti mit Tomaten",
+  "category": "Hauptgericht",
+  "servings": 2,
+  "duration": 25,
+  "ingredients": [
+    "250 g Spaghetti",
+    "200 g Kirschtomaten",
+    "2 Knoblauchzehen",
+    "2 EL Olivenöl",
+    "50 g Parmesan"
+  ],
+  "steps": [
+    "Spaghetti in Salzwasser kochen.",
+    "Knoblauch klein schneiden und in Olivenöl anbraten.",
+    "Tomaten hinzufügen und köcheln lassen.",
+    "Spaghetti unterheben und mit Parmesan servieren."
+  ]
+}
