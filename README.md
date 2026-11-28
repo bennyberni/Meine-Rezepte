@@ -1,11 +1,4 @@
-# Meine Rezeptküche
-Installierbare Web-App für Android und andere moderne Browser.
+# Meine Rezeptküche 2.1
+Alle Dateien aus diesem Ordner in das bestehende GitHub-Repository Meine-Rezepte hochladen und vorhandene Dateien ersetzen. GitHub Pages: main / root. Vorher in der alten App eine Sicherung exportieren. Keine Browserdaten löschen. Nach erfolgreichem Deployment die Seite online neu laden, gegebenenfalls App schließen und erneut öffnen. Version 2.1 steht im Kopfbereich. JSON-Rezepte unter ChatGPT-Rezept übernehmen importieren; Backups unter Sicherung. Bestehende lokale Speicherschlüssel bleiben erhalten. Offline nach erfolgreichem Online-Aufruf. Keine automatische Cloud-Synchronisation.
 
-## GitHub Pages
-1. Öffentliches Repository `rezeptkueche` erstellen.
-2. Alle Dateien aus diesem ZIP direkt in das Hauptverzeichnis hochladen (nicht das ZIP selbst).
-3. Settings → Pages → Build and deployment → Deploy from a branch → main → / (root) → Save.
-4. Nach Veröffentlichung die in Pages angezeigte HTTPS-Adresse öffnen.
-5. In Chrome auf Android: Menü ⋮ → App installieren bzw. Zum Startbildschirm hinzufügen.
-
-Die App benötigt beim ersten Aufruf Internet. Danach ist die Offline-Nutzung über den Service Worker vorgesehen. Rezepte und Einkaufslisten werden lokal gespeichert, nicht auf GitHub. Vor einem Geräte- oder Adresswechsel unter Sicherung ein JSON-Backup exportieren und in der neuen App importieren. Keine persönlichen Backup-Dateien in das öffentliche Repository hochladen. Es gibt keine automatische Cloud-Synchronisierung.
+Version 2.2: Rezeptbilder als image (Data-URL JPEG/PNG/WebP, max. 350000 Zeichen). Fotos im Editor hinzufügen oder entfernen. Backup-Version 3, ältere Backups kompatibel. Lokaler Speicher begrenzt.
